@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style> body { margin: 0; -webkit-font-smoothing: antialiased; } * { box-sizing: border-box; } </style>
+</helmet>
+
+<div style="background:oklch(98% 0.008 65); color:oklch(26% 0.015 50); font-family:'Work Sans',sans-serif; overflow-x:hidden; min-height:100vh; display:flex; flex-direction:column;">
+
+  <nav style="position:sticky; top:0; z-index:150; display:flex; align-items:center; justify-content:space-between; padding:24px 8vw; background:oklch(98% 0.008 65 / 0.92); backdrop-filter:blur(6px);">
+    <a href="Telling Pictures Homepage.dc.html" style="font-family:'Cormorant Garamond',serif; font-size:clamp(22px,2.4vw,34px); font-weight:600; letter-spacing:0.015em; color:oklch(26% 0.015 50); text-decoration:none; white-space:nowrap;">Telling Pictures.</a>
+    <div style="display:flex; align-items:center; gap:24px; white-space:nowrap;" class="tp-nav-links-desktop">
+      <a href="Over-mij.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Over mij</a>
+      <a href="Bruiloften.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Zakelijk</a>
+      <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase; border-bottom:1px solid oklch(26% 0.015 50); padding-bottom:3px;">Contact</a>
+    </div>
+  
+    <button onClick="{{ toggleMenu }}" class="tp-nav-burger" style="display:none; background:none; border:none; cursor:pointer; padding:8px; flex-direction:column; gap:5px;" aria-label="Menu">
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+    </button>
+  </nav>
+  <sc-if value="{{ menuOpen }}">
+    <div style="position:fixed; inset:0; background:oklch(98% 0.008 65); z-index:200; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:40px;">
+      <button onClick="{{ toggleMenu }}" style="position:absolute; top:28px; right:28px; background:none; border:none; font-size:26px; cursor:pointer; color:oklch(26% 0.015 50);">&times;</button>
+      <a href="Over-mij.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Over mij</a>
+      <a href="Bruiloften.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Zakelijk</a>
+      <a href="Contact.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Contact</a>
+    </div>
+  </sc-if>
+
+  <section style="flex:1; padding:min(11vw,120px) 8vw min(14vw,150px); max-width:640px; margin:0 auto; text-align:center; width:100%;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 28px; font-weight:500;">Contact</p>
+    <h1 style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(28px,4vw,46px); margin:0 0 24px; line-height:1.2; color:oklch(26% 0.015 50);">Laten we jouw verhaal vastleggen.</h1>
+    <p style="font-size:16px; line-height:1.8; color:oklch(48% 0.015 50); margin:0 0 48px;">Vertel me kort over je dag, je merk of je gezin &mdash; ik reageer binnen 48 uur.</p>
+
+    <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex; flex-direction:column; gap:14px; padding:56px 24px;">
+        <p style="font-family:'Cormorant Garamond',serif; font-size:26px; margin:0;">Dank je wel.</p>
+        <p style="font-size:15px; color:oklch(48% 0.015 50); margin:0;">Ik neem binnen 48 uur contact met je op.</p>
+      </div>
+    </sc-if>
+    <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+      <form onSubmit="{{ handleSubmit }}" style="display:flex; flex-direction:column; gap:26px; text-align:left;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px;" class="tp-form-row">
+          <input type="text" name="naam" required="" placeholder="Naam" style="padding:14px 0; border:none; border-bottom:1px solid oklch(26% 0.015 50 / 0.25); background:transparent; font-size:15px; font-family:inherit; color:oklch(26% 0.015 50); outline:none;" style-focus="border-color:oklch(55% 0.1 35);" />
+          <input type="email" name="email" required="" placeholder="E-mail" style="padding:14px 0; border:none; border-bottom:1px solid oklch(26% 0.015 50 / 0.25); background:transparent; font-size:15px; font-family:inherit; color:oklch(26% 0.015 50); outline:none;" style-focus="border-color:oklch(55% 0.1 35);" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px;" class="tp-form-row">
+          <input type="tel" name="telefoon" placeholder="Telefoon" style="padding:14px 0; border:none; border-bottom:1px solid oklch(26% 0.015 50 / 0.25); background:transparent; font-size:15px; font-family:inherit; color:oklch(26% 0.015 50); outline:none;" style-focus="border-color:oklch(55% 0.1 35);" />
+          <select name="type" style="padding:14px 0; border:none; border-bottom:1px solid oklch(26% 0.015 50 / 0.25); background:transparent; font-size:15px; font-family:inherit; color:oklch(26% 0.015 50); outline:none;" style-focus="border-color:oklch(55% 0.1 35);">
+            <option value="">Type opdracht</option>
+            <option value="bruiloft">Bruiloft</option>
+            <option value="shoot">Shoot</option>
+            <option value="zakelijk">Zakelijk</option>
+          </select>
+        </div>
+        <textarea name="bericht" required="" placeholder="Vertel iets over je dag of project" rows="4" style="padding:14px 0; border:none; border-bottom:1px solid oklch(26% 0.015 50 / 0.25); background:transparent; font-size:15px; font-family:inherit; color:oklch(26% 0.015 50); outline:none; resize:none;" style-focus="border-color:oklch(55% 0.1 35);"></textarea>
+        <button type="submit" style="margin-top:12px; align-self:center; background:none; color:oklch(26% 0.015 50); border:1px solid oklch(26% 0.015 50 / 0.4); text-decoration:none; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:500; padding:16px 40px; cursor:pointer; transition:transform 0.3s ease, background 0.3s ease, color 0.3s ease, border-color 0.3s ease;" style-hover="border-color:oklch(26% 0.015 50); background:oklch(26% 0.015 50); color:oklch(98% 0.008 65); transform:translateY(-2px);">Offerte aanvragen</button>
+      </form>
+    </sc-if>
+
+    <div style="display:flex; justify-content:center; gap:32px; margin-top:56px; font-size:13px;">
+      <a href="mailto:hallo@tellingpictures.nl" style="color:oklch(48% 0.015 50); text-decoration:none;" style-hover="color:oklch(26% 0.015 50);">hallo@tellingpictures.nl</a>
+      <a href="https://www.instagram.com/telling.pictures/" target="_blank" rel="noopener" style="color:oklch(48% 0.015 50); text-decoration:none;" style-hover="color:oklch(26% 0.015 50);">Instagram</a>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid oklch(26% 0.015 50 / 0.1); padding:36px 8vw; text-align:center;">
+    <span style="font-size:11px; letter-spacing:0.05em; color:oklch(58% 0.015 50);">&copy; 2026 Telling Pictures</span>
+  </footer>
+
+</div>
+<style>
+    .tp-nav-burger { display: none; }
+    @media (max-width: 640px) {
+      .tp-nav-links-desktop { display: none !important; }
+      .tp-nav-burger { display: flex !important; }
+    }
+    @media (max-width: 480px) {
+      .tp-form-row { grid-template-columns: 1fr !important; }
+    }
+</style>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { submitted: false, menuOpen: false };
+  handleSubmit = (e) => { e.preventDefault(); this.setState({ submitted: true }); };
+  toggleMenu = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+  renderVals() {
+    return {
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      handleSubmit: this.handleSubmit,
+      menuOpen: this.state.menuOpen,
+      toggleMenu: this.toggleMenu,
+    };
+  }
+}
+</script>
+</body>
+</html>

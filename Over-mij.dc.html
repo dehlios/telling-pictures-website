@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="./image-slot.js"></script>
+  <style> body { margin: 0; -webkit-font-smoothing: antialiased; } * { box-sizing: border-box; } </style>
+</helmet>
+
+<div style="background:oklch(98% 0.008 65); color:oklch(26% 0.015 50); font-family:'Work Sans',sans-serif; overflow-x:hidden;">
+
+  <nav style="position:sticky; top:0; z-index:150; display:flex; align-items:center; justify-content:space-between; padding:24px 8vw; background:oklch(98% 0.008 65 / 0.92); backdrop-filter:blur(6px);">
+    <a href="Telling Pictures Homepage.dc.html" style="font-family:'Cormorant Garamond',serif; font-size:clamp(22px,2.4vw,34px); font-weight:600; letter-spacing:0.015em; color:oklch(26% 0.015 50); text-decoration:none; white-space:nowrap;">Telling Pictures.</a>
+    <div style="display:flex; align-items:center; gap:24px; white-space:nowrap;" class="tp-nav-links-desktop">
+      <a href="Over-mij.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase; border-bottom:1px solid oklch(26% 0.015 50); padding-bottom:3px;">Over mij</a>
+      <a href="Bruiloften.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Zakelijk</a>
+      <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Contact</a>
+    </div>
+  
+    <button onClick="{{ toggleMenu }}" class="tp-nav-burger" style="display:none; background:none; border:none; cursor:pointer; padding:8px; flex-direction:column; gap:5px;" aria-label="Menu">
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+    </button>
+  </nav>
+  <sc-if value="{{ menuOpen }}">
+    <div style="position:fixed; inset:0; background:oklch(98% 0.008 65); z-index:200; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:40px;">
+      <button onClick="{{ toggleMenu }}" style="position:absolute; top:28px; right:28px; background:none; border:none; font-size:26px; cursor:pointer; color:oklch(26% 0.015 50);">&times;</button>
+      <a href="Over-mij.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Over mij</a>
+      <a href="Bruiloften.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Zakelijk</a>
+      <a href="Contact.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Contact</a>
+    </div>
+  </sc-if>
+
+  <!-- INTRO -->
+  <section style="padding:min(13vw,140px) 8vw min(4vw,40px); max-width:760px; margin:0 auto; text-align:center;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 28px; font-weight:500;">Over mij</p>
+    <h1 style="font-family:'Cormorant Garamond',serif; font-weight:300; font-style:italic; font-size:clamp(26px,3.6vw,42px); line-height:1.5; margin:0 0 24px; color:oklch(26% 0.015 50);">Visuele verhalenverteller uit Groningen.</h1>
+    <p style="font-size:17px; line-height:1.8; color:oklch(42% 0.02 50); margin:0;">Ik documenteer het leven van wie jij bent, tot wat je bouwt en alles daartussenin.</p>
+  </section>
+
+  <!-- PORTRAIT + STORY, side by side -->
+  <section style="padding:min(10vw,110px) 8vw min(16vw,180px); max-width:1300px; margin:0 auto; display:grid; grid-template-columns:minmax(260px,420px) 1fr; gap:min(8vw,96px); align-items:start;" class="tp-about-grid">
+    <image-slot id="about-portrait-full" shape="rect" fit="cover" placeholder="Over mij" src="" style="width:100%; aspect-ratio:2744/4284; position:sticky; top:120px;"></image-slot>
+    <div style="display:flex; flex-direction:column; gap:32px;">
+      <p style="font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:clamp(20px,2.2vw,25px); line-height:1.7; margin:0; color:oklch(26% 0.015 50);">Ik ben Dehlia, fotograaf, videomaker en verhalenliefhebber uit Groningen. Altijd op zoek naar echtheid, sfeer en dat ene kleine moment dat alles zegt.</p>
+      <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0;">Nog voordat ik een camera had, kon ik al uren verdwalen in beelden. Foto's en video's die een moment vangen dat je niet kunt naspelen, de manier waarop ze tijd voor even stilzetten en iets tastbaars maken van wat anders voorbij zou gaan.</p>
+      <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0;">Met Telling Pictures richt ik mij op verhalende fotografie en videografie. Beelden die de tijd even stilzetten, zodat herinneringen een beetje langer meegaan.</p>
+      <a href="Telling Pictures Homepage.dc.html#werk" style="margin-top:8px; color:oklch(26% 0.015 50); text-decoration:none; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; border-bottom:1px solid oklch(26% 0.015 50 / 0.4); padding-bottom:5px; width:fit-content;" style-hover="border-color:oklch(26% 0.015 50);">Bekijk mijn werk</a>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid oklch(26% 0.015 50 / 0.1); padding:36px 8vw; text-align:center;">
+    <span style="font-size:11px; letter-spacing:0.05em; color:oklch(58% 0.015 50);">&copy; 2026 Telling Pictures</span>
+  </footer>
+
+</div>
+
+<style>
+  @media (max-width: 860px) {
+    .tp-about-grid { grid-template-columns: 1fr !important; }
+    .tp-about-grid image-slot { position: static !important; }
+  }
+
+    .tp-nav-burger { display: none; }
+    @media (max-width: 640px) {
+      .tp-nav-links-desktop { display: none !important; }
+      .tp-nav-burger { display: flex !important; }
+    }
+</style>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  toggleMenu = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+  renderVals() {
+    return { menuOpen: this.state.menuOpen, toggleMenu: this.toggleMenu };
+  }
+}
+</script>
+</body>
+</html>

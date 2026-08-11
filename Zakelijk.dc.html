@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Zakelijke fotografie in Groningen | Telling Pictures</title>
+  <meta name="description" content="Zakelijke fotografie en videografie voor ondernemers: personal branding, bedrijfsfotografie, events en documentaire projecten." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="./image-slot.js"></script>
+  <style> body { margin: 0; -webkit-font-smoothing: antialiased; } * { box-sizing: border-box; } </style>
+</helmet>
+
+<div style="background:oklch(98% 0.008 65); color:oklch(26% 0.015 50); font-family:'Work Sans',sans-serif; overflow-x:hidden;">
+
+  <nav style="position:sticky; top:0; z-index:150; display:flex; align-items:center; justify-content:space-between; padding:24px 8vw; background:oklch(98% 0.008 65 / 0.92); backdrop-filter:blur(6px);">
+    <a href="Telling Pictures Homepage.dc.html" style="font-family:'Cormorant Garamond',serif; font-size:clamp(22px,2.4vw,34px); font-weight:600; letter-spacing:0.015em; color:oklch(26% 0.015 50); text-decoration:none; white-space:nowrap;">Telling Pictures.</a>
+    <div style="display:flex; align-items:center; gap:24px; white-space:nowrap;" class="tp-nav-links-desktop">
+      <a href="Over-mij.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Over mij</a>
+      <a href="Bruiloften.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase; border-bottom:1px solid oklch(26% 0.015 50); padding-bottom:3px;">Zakelijk</a>
+      <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Contact</a>
+    </div>
+  
+    <button onClick="{{ toggleMenu }}" class="tp-nav-burger" style="display:none; background:none; border:none; cursor:pointer; padding:8px; flex-direction:column; gap:5px;" aria-label="Menu">
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+    </button>
+  </nav>
+  <sc-if value="{{ menuOpen }}">
+    <div style="position:fixed; inset:0; background:oklch(98% 0.008 65); z-index:200; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:40px;">
+      <button onClick="{{ toggleMenu }}" style="position:absolute; top:28px; right:28px; background:none; border:none; font-size:26px; cursor:pointer; color:oklch(26% 0.015 50);">&times;</button>
+      <a href="Over-mij.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Over mij</a>
+      <a href="Bruiloften.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Zakelijk</a>
+      <a href="Contact.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Contact</a>
+    </div>
+  </sc-if>
+
+  <!-- HERO -->
+  <section style="position:relative; width:100%; height:88vh; min-height:560px; overflow:hidden;">
+    <div style="position:absolute; inset:-14%; will-change:transform; object-fit:cover;" data-parallax="hero"><image-slot id="brand-hero" shape="rect" placeholder="Zakelijk – Hero" src="" style="width:100%; height:100%;"></image-slot></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, oklch(10% 0.02 50 / 0.1) 0%, transparent 35%, oklch(8% 0.02 50 / 0.55) 100%); pointer-events:none;"></div>
+    <div style="position:absolute; left:0; right:0; bottom:22%; padding:0 8vw; text-align:center; pointer-events:none;">
+      <h1 style="color:oklch(97% 0.01 60); font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(38px,6vw,72px); margin:0 0 16px;">Zakelijk</h1>
+      <p style="color:oklch(94% 0.01 60 / 0.9); font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:clamp(18px,2vw,24px); margin:0;">Beelden die laten zien wie je bent, waar je voor staat en wat je bouwt.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section style="padding:min(12vw,130px) 8vw min(2vw,20px); max-width:900px; margin:0 auto; text-align:center;">
+    <p style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(20px,2.4vw,26px); line-height:1.6; margin:0 0 28px; color:oklch(26% 0.015 50);">Meer dan mooie foto's.</p>
+    <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0 auto 24px; max-width:820px;">Goede zakelijke fotografie laat niet alleen zien wat je doet, maar vooral waarom mensen voor jou kiezen.</p>
+    <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0 auto 24px; max-width:820px;">Samen cre&euml;ren we zakelijke beelden die passen bij jouw merk, jouw uitstraling en jouw verhaal. Professionele foto's die vertrouwen uitstralen en jarenlang gebruikt kunnen worden op je website, social media en marketing.</p>
+    <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0 auto; max-width:820px;">Geen stijve poses, maar beelden die professioneel aanvoelen &eacute;n laten zien wie jij bent.</p>
+  </section>
+
+  <!-- MINI PORTFOLIO — editorial collage -->
+  <section style="padding:min(9vw,90px) 8vw min(12vw,130px); max-width:1200px; margin:0 auto;">
+    <div style="display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr); grid-auto-rows:110px; gap:16px;" class="tp-mosaic-grid">
+      <sc-for list="{{ photos }}" as="p" hint-placeholder-count="7">
+        <div style="{{ p.wrapStyle }}" class="tp-reveal" data-delay="{{ p.delay }}">
+          <image-slot id="{{ p.id }}" shape="rect" placeholder="{{ p.placeholder }}" src="" style="width:100%; height:100%;"></image-slot>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- WAT FOTOGRAFEER IK -->
+  <section style="padding:0 8vw min(16vw,170px); max-width:1200px; margin:0 auto;">
+    <p style="font-size:12px; letter-spacing:0.22em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 min(6vw,56px); font-weight:600; text-align:center;">Wat fotografeer ik?</p>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:min(6vw,64px);" class="tp-services-grid">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
+        <div style="text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif; font-size:23px; font-weight:500; margin:0 0 14px; color:oklch(26% 0.015 50);">{{ s.title }}</p>
+          <p style="font-size:14px; line-height:1.75; color:oklch(48% 0.015 50); margin:0;">{{ s.text }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- WERKWIJZE -->
+  <section style="padding:0 8vw min(14vw,150px); max-width:900px; margin:0 auto;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 40px; font-weight:500; text-align:center;">Werkwijze</p>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:min(5vw,48px);" class="tp-steps-grid">
+      <sc-for list="{{ steps }}" as="step" hint-placeholder-count="3">
+        <div style="text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif; font-size:36px; font-weight:300; margin:0 0 16px; color:oklch(55% 0.1 35);">{{ step.n }}</p>
+          <p style="font-family:'Cormorant Garamond',serif; font-size:20px; margin:0 0 10px; color:oklch(26% 0.015 50);">{{ step.title }}</p>
+          <p style="font-size:14px; line-height:1.7; color:oklch(48% 0.015 50); margin:0;">{{ step.text }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- INVESTERING -->
+  <section style="padding:0 8vw min(6vw,60px); max-width:900px; margin:0 auto; text-align:center;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 min(6vw,56px); font-weight:500;">Investering</p>
+    <p style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(20px,2.4vw,26px); line-height:1.6; margin:0 0 28px; color:oklch(26% 0.015 50);">Iedere onderneming is uniek.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto 20px; max-width:780px;">Of je nu nieuwe beelden nodig hebt voor je website, content wilt cre&euml;ren voor social media, een evenement organiseert of een bijzonder project wilt laten vastleggen: iedere opdracht vraagt om een andere aanpak.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto min(7vw,64px); max-width:780px;">Daarom werk ik met richtprijzen. Zo krijg je alvast een goed beeld van de investering. Op basis van jouw wensen maak ik vrijblijvend een voorstel dat aansluit bij jouw onderneming.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:min(4vw,32px); margin-bottom:min(8vw,72px);" class="tp-pricing-grid">
+      <sc-for list="{{ rates }}" as="r" hint-placeholder-count="3">
+        <div style="text-align:center; padding:min(4vw,32px) min(2vw,16px); border-top:1px solid oklch(26% 0.015 50 / 0.15);">
+          <p style="font-family:'Cormorant Garamond',serif; font-size:20px; margin:0 0 12px; color:oklch(26% 0.015 50);">{{ r.name }}</p>
+          <p style="font-family:'Cormorant Garamond',serif; font-size:20px; color:oklch(55% 0.1 35); margin:0;">{{ r.price }}</p>
+        </div>
+      </sc-for>
+    </div>
+
+    <p style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(20px,2.4vw,25px); line-height:1.5; margin:0 0 22px; color:oklch(26% 0.015 50);">Geen opdracht is hetzelfde.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto 8px; max-width:640px;">Sommige opdrachten passen perfect binnen bovenstaande richtprijzen. Andere vragen juist om een compleet andere aanpak.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto min(6vw,48px); max-width:640px;">Vertel me gerust waar je naar op zoek bent. Ik denk graag met je mee en maak vrijblijvend een voorstel dat aansluit bij jouw wensen.</p>
+    <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; border:1px solid oklch(26% 0.015 50 / 0.4); padding:16px 40px; display:inline-block; transition:transform 0.3s ease, background 0.3s ease, color 0.3s ease, border-color 0.3s ease;" style-hover="border-color:oklch(26% 0.015 50); background:oklch(26% 0.015 50); color:oklch(98% 0.008 65); transform:translateY(-2px);">Vraag vrijblijvend een voorstel aan</a>
+  </section>
+
+  <!-- OOK IN BEWEGING -->
+  <section style="padding:0 8vw min(15vw,160px); max-width:1100px; margin:min(4vw,32px) auto 0; text-align:center;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 20px; font-weight:500;">Ook in beweging</p>
+    <p style="font-size:14px; line-height:1.85; color:oklch(50% 0.015 50); margin:0 auto min(4vw,32px); max-width:600px;">Sommige verhalen vragen om meer dan &eacute;&eacute;n stilstaand beeld. Daarom leg ik momenten ook vast in beweging, van korte brandingfilms tot aftermovies die de sfeer van een evenement vertellen.</p>
+    <div ref="{{ videoSlotRef }}" onClick="{{ onVideoSlotClick }}" onDrop="{{ onVideoDrop }}" onDragOver="{{ onVideoDragOver }}" onDragLeave="{{ onVideoDragLeave }}" style="position:relative; width:100%; padding-top:50.6%; overflow:hidden; cursor:pointer; background:oklch(93% 0.01 60);">
+      <sc-if value="{{ hasVideo }}" hint-placeholder-val="{{ false }}">
+        <video autoplay="" muted="" loop="" playsinline="" webkit-playsinline="" disablepictureinpicture="" controlslist="nodownload noplaybackrate nofullscreen" src="{{ videoSrc }}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; pointer-events:none;"></video>
+      </sc-if>
+      <sc-if value="{{ !hasVideo }}" hint-placeholder-val="{{ true }}">
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:oklch(50% 0.02 50); border:1px dashed oklch(50% 0.02 50 / 0.35);">
+          <span style="font-size:13px; letter-spacing:0.05em;">Sleep hier een videofragment (MP4) of klik om te uploaden</span>
+          <span style="font-size:11px; opacity:0.7;">Aftermovie \u2013 Grandioos</span>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasVideo }}" hint-placeholder-val="{{ false }}">
+        <button onClick="{{ onVideoReplaceClick }}" style="position:absolute; bottom:14px; right:14px; z-index:5; background:oklch(10% 0.02 50 / 0.55); color:oklch(98% 0.01 60); border:1px solid oklch(98% 0.01 60 / 0.4); font-size:11px; letter-spacing:0.05em; padding:8px 16px; cursor:pointer; backdrop-filter:blur(4px);">Vervang video</button>
+      </sc-if>
+      <input type="file" accept="video/mp4,video/webm,video/quicktime" ref="{{ videoInputRef }}" onChange="{{ onVideoFileChange }}" style="display:none;" />
+    </div>
+    <p style="font-size:11px; letter-spacing:0.05em; color:oklch(58% 0.015 50); margin:10px 0 0; text-align:left;">Grandioos Alteveer &mdash; 2025</p>
+  </section>
+
+  <footer style="border-top:1px solid oklch(26% 0.015 50 / 0.1); padding:36px 8vw; text-align:center;">
+    <span style="font-size:11px; letter-spacing:0.05em; color:oklch(58% 0.015 50);">&copy; 2026 Telling Pictures</span>
+  </footer>
+
+</div>
+
+<style>
+  .tp-reveal { opacity:0; transform:translateY(24px); transition:opacity 0.8s ease, transform 0.8s ease; }
+  .tp-reveal.tp-visible { opacity:1; transform:translateY(0); }
+  @media (max-width: 860px) {
+    .tp-mosaic-grid { grid-template-columns: 1fr 1fr !important; grid-auto-rows: 140px !important; }
+    .tp-mosaic-grid > div { grid-column: span 1 !important; grid-row: span 2 !important; }
+    .tp-services-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
+    .tp-steps-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+    .tp-pricing-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
+  }
+
+    .tp-nav-burger { display: none; }
+    @media (max-width: 640px) {
+      .tp-nav-links-desktop { display: none !important; }
+      .tp-nav-burger { display: flex !important; }
+    }
+</style>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { videoSrc: '', videoDragOver: false, menuOpen: false };
+  toggleMenu = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+  videoStorageKey = 'tp-video-slot-zakelijk-ook-in-beweging';
+
+  componentDidMount() {
+    try {
+      const saved = localStorage.getItem(this.videoStorageKey);
+      if (saved) this.setState({ videoSrc: saved });
+    } catch (e) {}
+    this._onScroll = () => {
+      const el = document.querySelector('[data-parallax="hero"]');
+      if (el) {
+        const rect = el.parentElement.getBoundingClientRect();
+        const maxShift = rect.height * 0.1;
+        const shift = Math.max(-maxShift, Math.min(maxShift, rect.top * 0.12));
+        el.style.transform = `translate3d(0, ${shift}px, 0)`;
+      }
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+
+    const items = document.querySelectorAll('.tp-reveal');
+    this._observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = Number(entry.target.getAttribute('data-delay')) || 0;
+          setTimeout(() => entry.target.classList.add('tp-visible'), delay);
+          this._observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach((el) => this._observer.observe(el));
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    if (this._observer) this._observer.disconnect();
+  }
+
+  loadVideoFile(file) {
+    if (!file || !/^video\/(mp4|webm|quicktime)$/.test(file.type)) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = reader.result;
+      this.setState({ videoSrc: dataUrl });
+      try { localStorage.setItem(this.videoStorageKey, dataUrl); } catch (e) {}
+    };
+    reader.readAsDataURL(file);
+  }
+
+  onVideoSlotClick = () => { if (!this.state.videoSrc && this._videoInput) this._videoInput.click(); };
+  onVideoReplaceClick = (e) => { e.stopPropagation(); if (this._videoInput) this._videoInput.click(); };
+  onVideoFileChange = (e) => { const f = e.target.files && e.target.files[0]; this.loadVideoFile(f); };
+  onVideoDrop = (e) => { e.preventDefault(); const f = e.dataTransfer.files && e.dataTransfer.files[0]; this.loadVideoFile(f); };
+  onVideoDragOver = (e) => { e.preventDefault(); };
+  onVideoDragLeave = (e) => { e.preventDefault(); };
+
+  renderVals() {
+    return {
+      menuOpen: this.state.menuOpen,
+      toggleMenu: this.toggleMenu,
+      photos: [
+        { id: 'b-1', placeholder: 'Zakelijk 01 – verticaal', wrapStyle: 'grid-column:1; grid-row:1 / span 4; min-width:0;', delay: 0 },
+        { id: 'b-2', placeholder: 'Zakelijk 02 – horizontaal', wrapStyle: 'grid-column:2 / span 2; grid-row:1 / span 2; min-width:0;', delay: 100 },
+        { id: 'b-3', placeholder: 'Zakelijk 03 – horizontaal', wrapStyle: 'grid-column:2 / span 2; grid-row:3 / span 2; min-width:0;', delay: 200 },
+        { id: 'b-4', placeholder: 'Zakelijk 04 – horizontaal breed', wrapStyle: 'grid-column:1 / span 2; grid-row:5 / span 2; min-width:0;', delay: 300 },
+        { id: 'b-5', placeholder: 'Zakelijk 05 – verticaal', wrapStyle: 'grid-column:3; grid-row:5 / span 2; min-width:0;', delay: 400 },
+        { id: 'b-6', placeholder: 'Zakelijk 06 – verticaal', wrapStyle: 'grid-column:1; grid-row:7 / span 2; min-width:0;', delay: 500 },
+        { id: 'b-7', placeholder: 'Zakelijk 07 – horizontaal breed', wrapStyle: 'grid-column:2 / span 2; grid-row:7 / span 2; min-width:0;', delay: 600 },
+      ],
+      services: [
+        { title: 'Bedrijfsfotografie', text: 'Professionele beelden voor ondernemers, bedrijven en teams. Van portretten en werksfeer tot content voor websites, social media en marketing.' },
+        { title: 'Eventfotografie', text: 'Van bedrijfsborrels en open dagen tot congressen en evenementen. Ongedwongen beelden die de sfeer van de dag laten zien.' },
+        { title: 'Verhalen & Projecten', text: "Voor organisaties, maatschappelijke initiatieven en bijzondere projecten die vragen om meer dan alleen mooie foto's. Authentieke beelden die een verhaal vertellen en laten zien wat er \u00e9cht gebeurt." },
+      ],
+      steps: [
+        { n: '01', title: 'Kennismaking', text: 'We bespreken jouw onderneming, doelgroep en wensen.' },
+        { n: '02', title: 'Fotoshoot', text: 'In een ontspannen sfeer maken we een complete beeldbank die past bij jouw merk.' },
+        { n: '03', title: 'Oplevering', text: "Binnen twee weken ontvang je een professionele online galerij met de bewerkte foto's." },
+      ],
+      rates: [
+        { name: 'Bedrijfsfotografie', price: 'Vanaf \u20ac225 excl. btw' },
+        { name: 'Eventfotografie', price: 'Vanaf \u20ac325 excl. btw' },
+        { name: 'Verhalen & Projecten', price: 'Prijs op aanvraag' },
+      ],
+      hasVideo: !!this.state.videoSrc,
+      videoSrc: this.state.videoSrc,
+      videoSlotRef: (el) => {},
+      videoInputRef: (el) => { this._videoInput = el; },
+      onVideoSlotClick: this.onVideoSlotClick,
+      onVideoReplaceClick: this.onVideoReplaceClick,
+      onVideoFileChange: this.onVideoFileChange,
+      onVideoDrop: this.onVideoDrop,
+      onVideoDragOver: this.onVideoDragOver,
+      onVideoDragLeave: this.onVideoDragLeave,
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="./image-slot.js"></script>
+  <style> body { margin: 0; -webkit-font-smoothing: antialiased; } * { box-sizing: border-box; } </style>
+</helmet>
+
+<div style="background:oklch(98% 0.008 65); color:oklch(26% 0.015 50); font-family:'Work Sans',sans-serif; overflow-x:hidden;">
+
+  <nav style="position:sticky; top:0; z-index:150; display:flex; align-items:center; justify-content:space-between; padding:24px 8vw; background:oklch(98% 0.008 65 / 0.92); backdrop-filter:blur(6px);">
+    <a href="Telling Pictures Homepage.dc.html" style="font-family:'Cormorant Garamond',serif; font-size:clamp(22px,2.4vw,34px); font-weight:600; letter-spacing:0.015em; color:oklch(26% 0.015 50); text-decoration:none; white-space:nowrap;">Telling Pictures.</a>
+    <div style="display:flex; align-items:center; gap:24px; white-space:nowrap;" class="tp-nav-links-desktop">
+      <a href="Over-mij.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Over mij</a>
+      <a href="Bruiloften.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase; border-bottom:1px solid oklch(26% 0.015 50); padding-bottom:3px;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Zakelijk</a>
+      <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); opacity:0.85; text-decoration:none; font-size:12px; letter-spacing:0.07em; text-transform:uppercase;" style-hover="opacity:0.55;">Contact</a>
+    </div>
+  
+    <button onClick="{{ toggleMenu }}" class="tp-nav-burger" style="display:none; background:none; border:none; cursor:pointer; padding:8px; flex-direction:column; gap:5px;" aria-label="Menu">
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+      <span style="width:22px; height:1px; background:oklch(26% 0.015 50); display:block;"></span>
+    </button>
+  </nav>
+  <sc-if value="{{ menuOpen }}">
+    <div style="position:fixed; inset:0; background:oklch(98% 0.008 65); z-index:200; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:40px;">
+      <button onClick="{{ toggleMenu }}" style="position:absolute; top:28px; right:28px; background:none; border:none; font-size:26px; cursor:pointer; color:oklch(26% 0.015 50);">&times;</button>
+      <a href="Over-mij.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Over mij</a>
+      <a href="Bruiloften.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Bruiloften</a>
+      <a href="Lifestyle.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Lifestyle</a>
+      <a href="Zakelijk.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Zakelijk</a>
+      <a href="Contact.dc.html" onClick="{{ toggleMenu }}" style="color:oklch(26% 0.015 50); text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:300;">Contact</a>
+    </div>
+  </sc-if>
+
+  <!-- HERO -->
+  <section style="position:relative; width:100%; height:88vh; min-height:560px; overflow:hidden;">
+    <div style="position:absolute; inset:-14%; will-change:transform; object-fit:cover;" data-parallax="hero"><image-slot id="shoots-hero" shape="rect" placeholder="Lifestyle – Hero" src="" style="width:100%; height:100%;"></image-slot></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, oklch(10% 0.02 50 / 0.1) 0%, transparent 35%, oklch(8% 0.02 50 / 0.55) 100%); pointer-events:none;"></div>
+    <div style="position:absolute; left:0; right:0; bottom:22%; padding:0 8vw; text-align:center; pointer-events:none;">
+      <h1 style="color:oklch(97% 0.01 60); font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(38px,6vw,72px); margin:0 0 16px;">Lifestyle</h1>
+      <p style="color:oklch(94% 0.01 60 / 0.9); font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:clamp(18px,2vw,24px); margin:0;">Koppels &bull; Families &bull; Zwangerschap &bull; Newborn</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section style="padding:min(12vw,130px) 8vw min(2vw,20px); max-width:900px; margin:0 auto; text-align:center;">
+    <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0 auto 24px; max-width:780px;">Sommige momenten vragen niet om een bijzondere gelegenheid. Juist de gewone dagen, de groei van je gezin, een zwangerschap of een nieuw hoofdstuk in je leven verdienen het om herinnerd te worden.</p>
+    <p style="font-size:16px; line-height:1.9; color:oklch(42% 0.02 50); margin:0 auto; max-width:780px;">Tijdens een lifestylereportage draait het niet om perfecte poses, maar om echtheid. Om beelden waarin je jezelf herkent, nu &eacute;n over twintig jaar.</p>
+  </section>
+
+  <!-- MINI PORTFOLIO — editorial collage -->
+  <section style="padding:min(9vw,90px) 8vw min(12vw,130px); max-width:1200px; margin:0 auto;">
+    <div style="display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr); grid-auto-rows:140px; gap:16px;" class="tp-mosaic-grid">
+      <sc-for list="{{ photos }}" as="p" hint-placeholder-count="6">
+        <div style="{{ p.wrapStyle }}" class="tp-reveal" data-delay="{{ p.delay }}">
+          <image-slot id="{{ p.id }}" shape="rect" placeholder="{{ p.placeholder }}" src="" style="width:100%; height:100%;"></image-slot>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- MOGELIJKE REPORTAGES -->
+  <section style="padding:0 8vw min(14vw,150px); max-width:1000px; margin:0 auto;">
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(26px,3.4vw,38px); margin:0 0 min(6vw,56px); color:oklch(26% 0.015 50); text-align:center;">Welke reportages zijn mogelijk?</h2>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:min(4vw,40px);" class="tp-categories-grid">
+      <sc-for list="{{ categories }}" as="cat" hint-placeholder-count="4">
+        <div style="text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif; font-size:22px; margin:0 0 12px; color:oklch(26% 0.015 50);">{{ cat.title }}</p>
+          <p style="font-size:14px; line-height:1.7; color:oklch(48% 0.015 50); margin:0;">{{ cat.text }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- INVESTERING -->
+  <section style="padding:0 8vw min(15vw,160px); max-width:900px; margin:0 auto;">
+    <p style="font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:oklch(55% 0.1 35); margin:0 0 min(6vw,56px); font-weight:500; text-align:center;">Investering</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:min(6vw,64px); max-width:680px; margin:0 auto min(6vw,56px);" class="tp-pricing-grid">
+      <sc-for list="{{ packages }}" as="pkg" hint-placeholder-count="2">
+        <div style="text-align:center; padding:min(5vw,44px) min(3vw,28px); border:1px solid oklch(26% 0.015 50 / 0.15);">
+          <p style="font-family:'Cormorant Garamond',serif; font-size:24px; margin:0 0 20px; color:oklch(26% 0.015 50);">{{ pkg.name }}</p>
+          <p style="font-size:14px; color:oklch(48% 0.015 50); margin:0 0 6px;">{{ pkg.duration }}</p>
+          <p style="font-size:14px; color:oklch(48% 0.015 50); margin:0 0 20px;">{{ pkg.photos }}</p>
+          <p style="font-family:'Cormorant Garamond',serif; font-size:30px; color:oklch(55% 0.1 35); margin:0;">{{ pkg.price }}</p>
+        </div>
+      </sc-for>
+    </div>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto 8px; max-width:640px; text-align:center;">Alle reportages zijn inclusief zorgvuldige nabewerking en een online galerij.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto 8px; max-width:640px; text-align:center;">Extra beelden zijn altijd bij te bestellen.</p>
+    <p style="font-size:15px; line-height:1.85; color:oklch(48% 0.015 50); margin:0 auto; max-width:640px; text-align:center;">Meer informatie ontvang je na het boeken van een reportage.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding:0 8vw min(18vw,200px); max-width:560px; margin:0 auto; text-align:center;">
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(26px,3.4vw,38px); margin:0 0 32px; color:oklch(26% 0.015 50);">Lijkt het je leuk om samen iets moois vast te leggen?</h2>
+    <a href="Contact.dc.html" style="color:oklch(26% 0.015 50); text-decoration:none; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; border:1px solid oklch(26% 0.015 50 / 0.4); padding:16px 40px; display:inline-block; transition:transform 0.3s ease, background 0.3s ease, color 0.3s ease, border-color 0.3s ease;" style-hover="border-color:oklch(26% 0.015 50); background:oklch(26% 0.015 50); color:oklch(98% 0.008 65); transform:translateY(-2px);">Boek een reportage</a>
+  </section>
+
+  <footer style="border-top:1px solid oklch(26% 0.015 50 / 0.1); padding:36px 8vw; text-align:center;">
+    <span style="font-size:11px; letter-spacing:0.05em; color:oklch(58% 0.015 50);">&copy; 2026 Telling Pictures</span>
+  </footer>
+
+</div>
+
+<style>
+  .tp-reveal { opacity:0; transform:translateY(24px); transition:opacity 0.8s ease, transform 0.8s ease; }
+  .tp-reveal.tp-visible { opacity:1; transform:translateY(0); }
+  @media (max-width: 860px) {
+    .tp-mosaic-grid { grid-template-columns: 1fr 1fr !important; grid-auto-rows: 170px !important; }
+    .tp-mosaic-grid > div { grid-column: span 1 !important; grid-row: span 2 !important; }
+    .tp-categories-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
+    .tp-pricing-grid { grid-template-columns: 1fr !important; }
+  }
+
+    .tp-nav-burger { display: none; }
+    @media (max-width: 640px) {
+      .tp-nav-links-desktop { display: none !important; }
+      .tp-nav-burger { display: flex !important; }
+    }
+</style>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  toggleMenu = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+  componentDidMount() {
+    this._onScroll = () => {
+      const el = document.querySelector('[data-parallax="hero"]');
+      if (el) {
+        const rect = el.parentElement.getBoundingClientRect();
+        const maxShift = rect.height * 0.1;
+        const shift = Math.max(-maxShift, Math.min(maxShift, rect.top * 0.12));
+        el.style.transform = `translate3d(0, ${shift}px, 0)`;
+      }
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+
+    const items = document.querySelectorAll('.tp-reveal');
+    this._observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = Number(entry.target.getAttribute('data-delay')) || 0;
+          setTimeout(() => entry.target.classList.add('tp-visible'), delay);
+          this._observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach((el) => this._observer.observe(el));
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    if (this._observer) this._observer.disconnect();
+  }
+
+  renderVals() {
+    return {
+      menuOpen: this.state.menuOpen,
+      toggleMenu: this.toggleMenu,
+      photos: [
+        { id: 's-1', placeholder: 'Lifestyle 01 – Koppels (tall, rechts)', wrapStyle: 'grid-column:3; grid-row:1 / span 4; min-width:0;', delay: 0 },
+        { id: 's-2', placeholder: 'Lifestyle 02 – Families (breed, linksboven)', wrapStyle: 'grid-column:1 / span 2; grid-row:1 / span 2; min-width:0;', delay: 100 },
+        { id: 's-3', placeholder: 'Lifestyle 03 – Newborn (verticaal)', wrapStyle: 'grid-column:1; grid-row:3 / span 2; min-width:0;', delay: 200 },
+        { id: 's-4', placeholder: 'Lifestyle 04 – Zwangerschap (verticaal)', wrapStyle: 'grid-column:2; grid-row:3 / span 2; min-width:0;', delay: 300 },
+        { id: 's-5', placeholder: 'Lifestyle 05 – Koppels (brede sluitband)', wrapStyle: 'grid-column:1 / span 2; grid-row:5 / span 2; min-width:0;', delay: 400 },
+        { id: 's-6', placeholder: 'Lifestyle 06 – Families (verticaal, rechtsonder)', wrapStyle: 'grid-column:3; grid-row:5 / span 2; min-width:0;', delay: 500 },
+      ],
+      categories: [
+        { title: 'Koppels', text: "Spontane beelden van jullie samen. Geen stijve poses, maar foto's waarin jullie jezelf herkennen." },
+        { title: 'Families', text: 'Van jonge gezinnen tot meerdere generaties. Ongedwongen herinneringen om voor altijd te bewaren.' },
+        { title: 'Zwangerschap', text: 'Een bijzondere periode die het verdient om op een rustige en pure manier vastgelegd te worden.' },
+        { title: 'Newborn', text: 'De eerste dagen of weken met jullie kindje. Thuis, ontspannen en precies zoals het echt is.' },
+      ],
+      packages: [
+        { name: 'Memories', duration: '1 uur', photos: "15 hoge resolutie foto's", price: '\u20ac225' },
+        { name: 'Standaard', duration: '2 uur', photos: "30 hoge resolutie foto's", price: '\u20ac375' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
